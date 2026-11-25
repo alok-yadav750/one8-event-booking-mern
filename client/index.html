@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="One8 Event Booking Platform - discover and book music concerts, sports tournaments and shopping events." />
+    <meta name="theme-color" content="#1f7a33" />
+    <title>One8 Event Booking Platform</title>
+    <script>
+      // Apply the saved theme BEFORE React loads, so the page never flashes the wrong colours
+      try {
+        var t = localStorage.getItem("one8_theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
