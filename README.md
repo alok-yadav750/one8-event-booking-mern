@@ -1,5 +1,11 @@
 # One8 Event Booking Platform (MERN Stack)
 
+🌐 **Live Website:** https://one8-event-booking-mern.vercel.app
+
+💻 **GitHub Repository:** https://github.com/alok-yadav750/one8-event-booking-mern
+
+🚀 **Backend API:** https://one8-event-booking-backend.onrender.com/api/events
+
 A full-stack event booking website built with **MongoDB, Express.js, React and Node.js**.
 Users browse events, register/login, book tickets and manage their bookings. Admins manage events and bookings and see sales analytics.
 
